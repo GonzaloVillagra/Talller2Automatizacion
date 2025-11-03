@@ -11,9 +11,9 @@ import static io.cucumber.junit.platform.engine.Constants.PLUGIN_PROPERTY_NAME;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectClasspathResource("features") // 1. Busca archivos .feature aquí
-@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "com.empresa") // 2. (LA CLAVE) Busca Step Definitions en este paquete
-@ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty, html:target/cucumber-report.html") // 3. (Para después) Genera reportes
+@SelectClasspathResource("features")
+@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "com.empresa")
+@ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty, html:target/cucumber-report.html")
 public class RunCucumberTest {
-    // Esta clase debe estar vacía
+
 }
